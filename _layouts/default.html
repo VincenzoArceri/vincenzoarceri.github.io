@@ -25,7 +25,7 @@
         <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
         
         {% if site.logo %}
-			<img src="{{site.logo | relative_url}}" alt="Logo" id="contactPhoto"/>
+			<img src="{{site.logo | relative_url}}" alt="{{ site.title }}" id="contactPhoto"/>
         {% endif %}
 
 
@@ -33,15 +33,17 @@
 		<ul class="headerList">
       <li><i class="fas fa-book-reader"></i><a href="#teaching">Teaching</a></li>
 			<li><i class="fas fa-book"></i><a href="#publications">Publications</a></li>
-      <li><i class="fas fa-laptop-code"></i><a href="#projects">Projects</a></li>
 			<li><i class="fas fa-chalkboard-teacher"></i><a href="#talks">Talks</a></li>
+      <li><i class="fas fa-laptop-code"></i><a href="#projects">Projects</a></li>
 		</ul>
 
     <ul class="headerList">
       <li><i class="fas fa-envelope"></i><a href="mailto:{{ site.mail-work }}">E-mail</a></li>
-      <li><i class="fab fa-linkedin"/></i><a href="{{ site.linkedin }}">Linkedin</a></li>
+      <li><i class="fab fa-linkedin"></i><a href="{{ site.linkedin }}">Linkedin</a></li>
       <li><i class="fab fa-researchgate"></i><a href="{{ site.research-gate }}">Research Gate</a></li>
       <li><i class="fab fa-google"></i><a href="{{ site.scholar }}">Google Scholar</a></li>
+      <li><i class="fab fa-orcid"></i><a href="{{ site.orchid }}">ORCID</a></li>
+      <li><i class="fab fa-github"></i><a href="{{ site.github-profile }}">GitHub</a></li>
     </ul>
       </header>
 	  
